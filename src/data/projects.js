@@ -33,6 +33,8 @@ import oneBhkRentalImage from "../assets/projects/1bhk-rental.jpeg";
 import mrugavarshaImage from "../assets/projects/mrugavarsha.jpeg";
 import ropyakYogvilleImage from "../assets/projects/ropyak-yogville.jpeg";
 import bahaarImage1 from "../assets/projects/bahaar copy.jpeg";
+import new2BhkImage from "../assets/projects/new-2bhk.jpeg";
+import new3BhkImage from "../assets/projects/new-3bhk.jpeg";
 
 
 
@@ -1291,6 +1293,58 @@ tourUrl:
 
   tourUrl:
     "https://tours.punepropertycircle.com/tours/EsE7QtgOe"
+},{
+  id: "new-2bhk",
+  name: "2 BHK",
+  sheetName: "2 BHK New Property",
+  category: "new",
+  location: "",
+  type: "2 BHK",
+  status: "New Project",
+  image: new2BhkImage,
+
+  shortDescription: "2 BHK New Property.",
+
+  description:
+    "Explore this 2 BHK property through a 360° virtual tour.",
+
+  features: [
+    "2 BHK Property",
+    "New Property",
+    "360° Virtual Tour Available"
+  ],
+
+  pricing: [],
+  has360: true,
+
+  tourUrl:
+    "https://tours.punepropertycircle.com/tours/woZsCRtat"
+},{
+  id: "new-3bhk",
+  name: "3 BHK",
+  sheetName: "3 BHK New Property",
+  category: "new",
+  location: "",
+  type: "3 BHK",
+  status: "New Project",
+  image: new3BhkImage,
+
+  shortDescription: "3 BHK New Property.",
+
+  description:
+    "Explore this 3 BHK property through a 360° virtual tour.",
+
+  features: [
+    "3 BHK Property",
+    "New Property",
+    "360° Virtual Tour Available"
+  ],
+
+  pricing: [],
+  has360: true,
+
+  tourUrl:
+    "https://tours.punepropertycircle.com/tours/FlPHQoHhn"
 },
 
 
