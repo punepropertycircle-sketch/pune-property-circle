@@ -35,6 +35,8 @@ import ropyakYogvilleImage from "../assets/projects/ropyak-yogville.jpeg";
 import bahaarImage1 from "../assets/projects/bahaar copy.jpeg";
 import new2BhkImage from "../assets/projects/new-2bhk.jpeg";
 import new3BhkImage from "../assets/projects/new-3bhk.jpeg";
+import bahaar25BhkImage from "../assets/projects/bahaar-2-5bhk.jpeg";
+import asawariResaleImage from "../assets/projects/asawari-resale.jpeg";
 
 
 
@@ -1346,7 +1348,43 @@ tourUrl:
   tourUrl:
     "https://tours.punepropertycircle.com/tours/FlPHQoHhn"
 },
-
+{
+  id: "resale-bahaar-2-5bhk",
+  name: "Bahaar 2.5 BHK",
+  category: "resale",
+  location: "",
+  type: "2.5 BHK",
+  status: "Resale",
+  image: bahaar25BhkImage,
+  shortDescription: "2.5 BHK resale property at Bahaar.",
+  description: "Explore Bahaar 2.5 BHK resale property with our 360° virtual tour. Contact us for more details.",
+  features: [
+    "2.5 BHK Flat",
+    "Resale Property",
+    "360° Virtual Tour Available"
+  ],
+  pricing: [],
+  has360: true,
+  tourUrl: "https://tours.punepropertycircle.com/tours/DnAc0FpQRO"
+},
+{
+  id: "resale-asawari-2",
+  name: "Asawari 2",
+  category: "resale",
+  location: "",
+  type: "",
+  status: "Resale",
+  image: asawariResaleImage,
+  shortDescription: "Resale property at Asawari.",
+  description: "Explore Asawari resale property with our 360° virtual tour. Contact us for more details.",
+  features: [
+    "Resale Property",
+    "360° Virtual Tour Available"
+  ],
+  pricing: [],
+  has360: true,
+  tourUrl: "https://tours.punepropertycircle.com/tours/FZ4L9OXJaf"
+},
 
 ];
 
