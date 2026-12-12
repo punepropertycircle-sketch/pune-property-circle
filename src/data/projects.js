@@ -37,6 +37,7 @@ import new2BhkImage from "../assets/projects/new-2bhk.jpeg";
 import new3BhkImage from "../assets/projects/new-3bhk.jpeg";
 import bahaar25BhkImage from "../assets/projects/bahaar-2-5bhk.jpeg";
 import asawariResaleImage from "../assets/projects/asawari-resale.jpeg";
+import bahaar3BhkImage from "../assets/projects/bahaar-3bhk.jpeg";
 
 
 
@@ -1385,7 +1386,25 @@ tourUrl:
   has360: true,
   tourUrl: "https://tours.punepropertycircle.com/tours/FZ4L9OXJaf"
 },
-
+{
+  id: "resale-bahaar-3bhk",
+  name: "Bahaar 3 BHK Resale",
+  category: "resale",
+  location: "",
+  type: "3 BHK",
+  status: "Available for Resale",
+  image: bahaar3BhkImage,
+  shortDescription: "Bahaar 3 BHK resale property.",
+  description: "Explore Bahaar 3 BHK resale property through a 360° virtual tour.",
+  features: [
+    "3 BHK",
+    "Resale Property",
+    "360° Virtual Tour Available"
+  ],
+  pricing: [],
+  has360: true,
+  tourUrl: "https://tours.punepropertycircle.com/tours/FI_10beQcF"
+},
 ];
 
 export default projects;
