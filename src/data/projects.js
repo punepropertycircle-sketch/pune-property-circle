@@ -38,6 +38,7 @@ import new3BhkImage from "../assets/projects/new-3bhk.jpeg";
 import bahaar25BhkImage from "../assets/projects/bahaar-2-5bhk.jpeg";
 import asawariResaleImage from "../assets/projects/asawari-resale.jpeg";
 import bahaar3BhkImage from "../assets/projects/bahaar-3bhk.jpeg";
+import hBungalowImage from "../assets/projects/h-bungalow.jpeg";
 
 
 
@@ -1404,6 +1405,27 @@ tourUrl:
   pricing: [],
   has360: true,
   tourUrl: "https://tours.punepropertycircle.com/tours/FI_10beQcF"
+},
+
+{
+  id: "new-h-bungalow",
+  name: "H Bungalow",
+  sheetName: "H Bungalow 14-12-26",
+  category: "new",
+  location: "",
+  type: "Bungalow",
+  status: "New Project",
+  image: hBungalowImage,
+  shortDescription: "Explore H Bungalow with an interactive 360° Virtual Tour.",
+  description: "Experience H Bungalow through an immersive 360° Virtual Tour and explore the property from your mobile or desktop.",
+  features: [
+    "Bungalow",
+    "360° Virtual Tour Available",
+    "Interactive Property Experience"
+  ],
+  pricing: "Contact for Details",
+  has360: true,
+  tourUrl: "https://tours.punepropertycircle.com/tours/QHyQNpD-u"
 },
 ];
 
