@@ -902,7 +902,7 @@ tourUrl:
 {
   id: "invisible-project-1",
   name: "Kumar Magana City",
-  sheetName: "Kumar Megana City",
+  sheetName: "Kumar Magana City",
   category: "invisible",
   location: "Pune",
   type: "2 BHK & 3 BHK",
@@ -912,7 +912,7 @@ tourUrl:
     "New 2 BHK & 3 BHK property in Pune.",
 
   description:
-    "Kumar Megana City offers new 2 BHK and 3 BHK residential properties in Pune.",
+    "Kumar Magana City offers new 2 BHK and 3 BHK residential properties in Pune.",
 
   features: [
     "2 BHK",
