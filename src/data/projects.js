@@ -1437,15 +1437,15 @@ tourUrl:
 
 {
   id: "new-kumar-megana-city-2bhk",
-  name: "Kumar Megana City 2 BHK",
+  name: "Kumar Magana City 2 BHK",
   sheetName: "kumar megana city 2 bhk 15-12-26",
   category: "new",
   location: "",
   type: "2 BHK",
   status: "New Project",
   image: kumarMeganaCity2BhkImage,
-  shortDescription: "Explore Kumar Megana City 2 BHK with an interactive 360° Virtual Tour.",
-  description: "Experience Kumar Megana City 2 BHK through an immersive 360° Virtual Tour.",
+  shortDescription: "Explore Kumar Magana City 2 BHK with an interactive 360° Virtual Tour.",
+  description: "Experience Kumar Magana City 2 BHK through an immersive 360° Virtual Tour.",
   features: [
     "2 BHK Apartment",
     "360° Virtual Tour Available",
@@ -1462,15 +1462,15 @@ tourUrl:
 
 {
   id: "new-kumar-megana-city-3bhk",
-  name: "Kumar Megana City 3 BHK",
+  name: "Kumar Magana City 3 BHK",
   sheetName: "kumar megana city 3 bhk 15-12-26",
   category: "new",
   location: "",
   type: "3 BHK",
   status: "New Project",
   image: kumarMeganaCity3BhkImage,
-  shortDescription: "Explore Kumar Megana City 3 BHK with an interactive 360° Virtual Tour.",
-  description: "Experience Kumar Megana City 3 BHK through an immersive 360° Virtual Tour.",
+  shortDescription: "Explore Kumar Magana City 3 BHK with an interactive 360° Virtual Tour.",
+  description: "Experience Kumar Magana City 3 BHK through an immersive 360° Virtual Tour.",
   features: [
     "3 BHK Apartment",
     "360° Virtual Tour Available",
