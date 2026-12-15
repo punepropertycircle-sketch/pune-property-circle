@@ -39,6 +39,9 @@ import bahaar25BhkImage from "../assets/projects/bahaar-2-5bhk.jpeg";
 import asawariResaleImage from "../assets/projects/asawari-resale.jpeg";
 import bahaar3BhkImage from "../assets/projects/bahaar-3bhk.jpeg";
 import hBungalowImage from "../assets/projects/h-bungalow.jpeg";
+import kumarMeganaCity2BhkImage from "../assets/projects/kumar-megana-city-2bhk.jpeg";
+import kumarMeganaCity3BhkImage from "../assets/projects/kumar-megana-city-3bhk.jpeg";
+import dc2RentalShopImage from "../assets/projects/dc-2-rental-shop.jpeg";
 
 
 
@@ -1426,6 +1429,81 @@ tourUrl:
   pricing: "Contact for Details",
   has360: true,
   tourUrl: "https://tours.punepropertycircle.com/tours/QHyQNpD-u"
+},
+
+// ========================================
+// NEW PROPERTY - KUMAR MEGANA CITY 2 BHK
+// ========================================
+
+{
+  id: "new-kumar-megana-city-2bhk",
+  name: "Kumar Megana City 2 BHK",
+  sheetName: "kumar megana city 2 bhk 15-12-26",
+  category: "new",
+  location: "",
+  type: "2 BHK",
+  status: "New Project",
+  image: kumarMeganaCity2BhkImage,
+  shortDescription: "Explore Kumar Megana City 2 BHK with an interactive 360° Virtual Tour.",
+  description: "Experience Kumar Megana City 2 BHK through an immersive 360° Virtual Tour.",
+  features: [
+    "2 BHK Apartment",
+    "360° Virtual Tour Available",
+    "Interactive Property Experience"
+  ],
+  pricing: [],
+  has360: true,
+  tourUrl: "https://tours.punepropertycircle.com/tours/XhTSNzfgZ"
+},
+
+// ========================================
+// NEW PROPERTY - KUMAR MEGANA CITY 3 BHK
+// ========================================
+
+{
+  id: "new-kumar-megana-city-3bhk",
+  name: "Kumar Megana City 3 BHK",
+  sheetName: "kumar megana city 3 bhk 15-12-26",
+  category: "new",
+  location: "",
+  type: "3 BHK",
+  status: "New Project",
+  image: kumarMeganaCity3BhkImage,
+  shortDescription: "Explore Kumar Megana City 3 BHK with an interactive 360° Virtual Tour.",
+  description: "Experience Kumar Megana City 3 BHK through an immersive 360° Virtual Tour.",
+  features: [
+    "3 BHK Apartment",
+    "360° Virtual Tour Available",
+    "Interactive Property Experience"
+  ],
+  pricing: [],
+  has360: true,
+  tourUrl: "https://tours.punepropertycircle.com/tours/qOUXrDRdR"
+},
+
+// ========================================
+// RENTAL PROPERTY - DC 2 RENTAL SHOP
+// ========================================
+
+{
+  id: "rental-dc-2-shop",
+  name: "DC 2 Rental Shop",
+  sheetName: "DC 2 rental shop 15-12-26",
+  category: "rental",
+  location: "",
+  type: "Commercial Shop",
+  status: "For Rent",
+  image: dc2RentalShopImage,
+  shortDescription: "Explore DC 2 Rental Shop through an interactive 360° Virtual Tour.",
+  description: "Explore the commercial rental shop through an immersive 360° Virtual Tour from your mobile or desktop.",
+  features: [
+    "Commercial Shop",
+    "Rental Property",
+    "360° Virtual Tour Available"
+  ],
+  pricing: [],
+  has360: true,
+  tourUrl: "https://tours.punepropertycircle.com/tours/jLzmujAZm"
 },
 ];
 
