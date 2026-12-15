@@ -901,7 +901,7 @@ tourUrl:
 },
 {
   id: "invisible-project-1",
-  name: "Kumar Megana City",
+  name: "Kumar Magana City",
   sheetName: "Kumar Megana City",
   category: "invisible",
   location: "Pune",
