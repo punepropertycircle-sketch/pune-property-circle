@@ -42,6 +42,7 @@ import hBungalowImage from "../assets/projects/h-bungalow.jpeg";
 import kumarMeganaCity2BhkImage from "../assets/projects/kumar-megana-city-2bhk.jpeg";
 import kumarMeganaCity3BhkImage from "../assets/projects/kumar-megana-city-3bhk.jpeg";
 import dc2RentalShopImage from "../assets/projects/dc-2-rental-shop.jpeg";
+import ruchaKeyStoneImage from "../assets/projects/rucha-key-stone.jpeg";
 
 
 
@@ -1504,6 +1505,27 @@ tourUrl:
   pricing: [],
   has360: true,
   tourUrl: "https://tours.punepropertycircle.com/tours/jLzmujAZm"
+},
+
+{
+  id: "plotting-rucha-key-stone",
+  name: "Rucha Key Stone",
+  sheetName: "Rucha Key Stone 21-12-26",
+  category: "plotting",
+  location: "",
+  type: "Plotting Project",
+  status: "New Project",
+  image: ruchaKeyStoneImage,
+  shortDescription: "Explore Rucha Key Stone through an interactive 360° Virtual Tour.",
+  description: "Experience the Rucha Key Stone plotting project through an immersive 360° Virtual Tour.",
+  features: [
+    "Plotting Project",
+    "360° Virtual Tour Available",
+    "Interactive Project Exploration"
+  ],
+  pricing: [],
+  has360: true,
+  tourUrl: "https://tours.punepropertycircle.com/tours/YUEsJCXQB"
 },
 ];
 
