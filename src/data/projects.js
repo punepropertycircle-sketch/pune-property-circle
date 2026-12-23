@@ -43,6 +43,7 @@ import kumarMeganaCity2BhkImage from "../assets/projects/kumar-megana-city-2bhk.
 import kumarMeganaCity3BhkImage from "../assets/projects/kumar-megana-city-3bhk.jpeg";
 import dc2RentalShopImage from "../assets/projects/dc-2-rental-shop.jpeg";
 import ruchaKeyStoneImage from "../assets/projects/rucha-key-stone.jpeg";
+import kalpataruBlossoms231226Image from "../assets/projects/kalpataru-blossoms-23-12-26.jpeg";
 
 
 
@@ -1526,6 +1527,40 @@ tourUrl:
   pricing: [],
   has360: true,
   tourUrl: "https://tours.punepropertycircle.com/tours/YUEsJCXQB"
+},
+// ========================================
+// NEW PROPERTY - KALPATARU BLOSSOMS
+// 23-12-2026
+// ========================================
+
+{
+  id: "new-kalpataru-blossoms-23-12-26",
+  name: "Kalpataru Blossoms",
+  sheetName: "kalpataru blossoms 23-12-26",
+  category: "new",
+  location: "Sinhgad Road, Pune",
+  type: "Residential Property",
+  status: "New Project",
+  image: kalpataruBlossoms231226Image,
+
+  shortDescription:
+    "Explore Kalpataru Blossoms through an interactive 360° Virtual Tour.",
+
+  description:
+    "Experience Kalpataru Blossoms, Sinhgad Road, Pune through an immersive 360° Virtual Tour from anywhere.",
+
+  features: [
+    "Residential Property",
+    "360° Virtual Tour Available",
+    "Interactive Property Experience",
+    "Mobile Friendly Virtual Tour"
+  ],
+
+  pricing: [],
+  has360: true,
+
+  tourUrl:
+    "https://tours.punepropertycircle.com/tours/ORUHTvo8E"
 },
 ];
 
