@@ -44,6 +44,7 @@ import kumarMeganaCity3BhkImage from "../assets/projects/kumar-megana-city-3bhk.
 import dc2RentalShopImage from "../assets/projects/dc-2-rental-shop.jpeg";
 import ruchaKeyStoneImage from "../assets/projects/rucha-key-stone.jpeg";
 import kalpataruBlossoms231226Image from "../assets/projects/kalpataru-blossoms-23-12-26.jpeg";
+import amitBloomfieldImage from "../assets/projects/amit-bloomfield.jpeg";
 
 
 
@@ -1561,6 +1562,41 @@ tourUrl:
 
   tourUrl:
     "https://tours.punepropertycircle.com/tours/ORUHTvo8E"
+},  
+
+// ========================================
+// NEW PROPERTY - AMIT BLOOMFIELD
+// 26-12-2026
+// ========================================
+
+{
+  id: "new-amit-bloomfield",
+  name: "Amit Bloomfield",
+  sheetName: "Amit bloom fuild 26-12-26",
+  category: "new",
+  location: "Ambegaon, Pune",
+  type: "Residential Property",
+  status: "New Project",
+  image: amitBloomfieldImage,
+
+  shortDescription:
+    "Explore Amit Bloomfield through an interactive 360° Virtual Tour.",
+
+  description:
+    "Experience Amit Bloomfield, Ambegaon, Pune through an immersive 360° Virtual Tour from anywhere.",
+
+  features: [
+    "Residential Property",
+    "360° Virtual Tour Available",
+    "Interactive Property Experience",
+    "Mobile Friendly Virtual Tour"
+  ],
+
+  pricing: [],
+  has360: true,
+
+  tourUrl:
+    "https://tours.punepropertycircle.com/tours/38NYA5nTs"
 },
 ];
 
