@@ -45,6 +45,7 @@ import dc2RentalShopImage from "../assets/projects/dc-2-rental-shop.jpeg";
 import ruchaKeyStoneImage from "../assets/projects/rucha-key-stone.jpeg";
 import kalpataruBlossoms231226Image from "../assets/projects/kalpataru-blossoms-23-12-26.jpeg";
 import amitBloomfieldImage from "../assets/projects/amit-bloomfield.jpeg";
+import kohinoorImage from "../assets/projects/kohinoor.jpeg";
 
 
 
@@ -1597,6 +1598,40 @@ tourUrl:
 
   tourUrl:
     "https://tours.punepropertycircle.com/tours/38NYA5nTs"
+},
+
+// ========================================
+// NEW PROPERTY - KOHINOOR
+// 29-12-2026
+// ========================================
+
+{
+  id: "new-kohinoor",
+  name: "Kohinoor",
+  sheetName: "kohinoor 29-12-26",
+  category: "new",
+  location: "",
+  type: "New Property",
+  status: "New Project",
+  image: kohinoorImage,
+
+  shortDescription:
+    "Explore Kohinoor through an interactive 360° Virtual Tour.",
+
+  description:
+    "Experience Kohinoor through an immersive 360° Virtual Tour from anywhere.",
+
+  features: [
+    "360° Virtual Tour Available",
+    "Interactive Property Experience",
+    "Mobile Friendly Virtual Tour"
+  ],
+
+  pricing: [],
+  has360: true,
+
+  tourUrl:
+    "https://tours.punepropertycircle.com/tours/AGXK82_L8"
 },
 ];
 
