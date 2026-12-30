@@ -46,6 +46,7 @@ import ruchaKeyStoneImage from "../assets/projects/rucha-key-stone.jpeg";
 import kalpataruBlossoms231226Image from "../assets/projects/kalpataru-blossoms-23-12-26.jpeg";
 import amitBloomfieldImage from "../assets/projects/amit-bloomfield.jpeg";
 import kohinoorImage from "../assets/projects/kohinoor.jpeg";
+import abhiruchiParisarResaleImage from "../assets/projects/abhiruchi-parisar-resale.jpeg";
 
 
 
@@ -1632,6 +1633,40 @@ tourUrl:
 
   tourUrl:
     "https://tours.punepropertycircle.com/tours/AGXK82_L8"
+},
+// ========================================
+// RESALE PROPERTY - ABHIRUCHI PARISAR
+// 30-12-2026
+// ========================================
+
+{
+  id: "resale-abhiruchi-parisar",
+  name: "Abhiruchi Parisar Resale",
+  sheetName: "Abhiruchi Parisar Resale 30-12-26",
+  category: "resale",
+  location: "",
+  type: "Resale Property",
+  status: "For Resale",
+  image: abhiruchiParisarResaleImage,
+
+  shortDescription:
+    "Explore Abhiruchi Parisar through an interactive 360° Virtual Tour.",
+
+  description:
+    "Experience Abhiruchi Parisar Resale through an immersive 360° Virtual Tour from anywhere.",
+
+  features: [
+    "Resale Property",
+    "360° Virtual Tour Available",
+    "Interactive Property Experience",
+    "Mobile Friendly Virtual Tour"
+  ],
+
+  pricing: [],
+  has360: true,
+
+  tourUrl:
+    "https://tours.punepropertycircle.com/tours/nUyoeauvo"
 },
 ];
 
