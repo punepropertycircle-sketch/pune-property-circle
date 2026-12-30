@@ -47,6 +47,7 @@ import kalpataruBlossoms231226Image from "../assets/projects/kalpataru-blossoms-
 import amitBloomfieldImage from "../assets/projects/amit-bloomfield.jpeg";
 import kohinoorImage from "../assets/projects/kohinoor.jpeg";
 import abhiruchiParisarResaleImage from "../assets/projects/abhiruchi-parisar-resale.jpeg";
+import miamiRentalImage from "../assets/projects/miami-rental.jpeg";
 
 
 
@@ -1667,6 +1668,41 @@ tourUrl:
 
   tourUrl:
     "https://tours.punepropertycircle.com/tours/nUyoeauvo"
+},  
+
+// ========================================
+// RENTAL PROPERTY - MIAMI RENTAL
+// 30-12-2026
+// ========================================
+
+{
+  id: "rental-miami",
+  name: "Miami Rental",
+  sheetName: "miami  Rental 30-12-26",
+  category: "rental",
+  location: "",
+  type: "Rental Property",
+  status: "For Rent",
+  image: miamiRentalImage,
+
+  shortDescription:
+    "Explore Miami Rental through an interactive 360° Virtual Tour.",
+
+  description:
+    "Experience Miami Rental through an immersive 360° Virtual Tour from anywhere.",
+
+  features: [
+    "Rental Property",
+    "360° Virtual Tour Available",
+    "Interactive Property Experience",
+    "Mobile Friendly Virtual Tour"
+  ],
+
+  pricing: [],
+  has360: true,
+
+  tourUrl:
+    "https://tours.punepropertycircle.com/tours/Tu35UkfGk"
 },
 ];
 
