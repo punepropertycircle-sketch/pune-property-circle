@@ -48,6 +48,7 @@ import amitBloomfieldImage from "../assets/projects/amit-bloomfield.jpeg";
 import kohinoorImage from "../assets/projects/kohinoor.jpeg";
 import abhiruchiParisarResaleImage from "../assets/projects/abhiruchi-parisar-resale.jpeg";
 import miamiRentalImage from "../assets/projects/miami-rental.jpeg";
+import asawariRental311226Image from "../assets/projects/asawari-rental-31-12-26.jpeg";
 
 
 
@@ -1703,6 +1704,41 @@ tourUrl:
 
   tourUrl:
     "https://tours.punepropertycircle.com/tours/Tu35UkfGk"
+},
+
+// ========================================
+// RENTAL PROPERTY - ASAWARI
+// 31-12-2026
+// ========================================
+
+{
+  id: "rental-asawari-31-12-26",
+  name: "Asawari Rental",
+  sheetName: "Asawari Rental 31-12-26",
+  category: "rental",
+  location: "",
+  type: "Rental Property",
+  status: "For Rent",
+  image: asawariRental311226Image,
+
+  shortDescription:
+    "Explore Asawari Rental through an interactive 360° Virtual Tour.",
+
+  description:
+    "Experience Asawari Rental through an immersive 360° Virtual Tour from anywhere.",
+
+  features: [
+    "Rental Property",
+    "360° Virtual Tour Available",
+    "Interactive Property Experience",
+    "Mobile Friendly Virtual Tour"
+  ],
+
+  pricing: [],
+  has360: true,
+
+  tourUrl:
+    "https://tours.punepropertycircle.com/tours/MiWWgaY_8"
 },
 ];
 
