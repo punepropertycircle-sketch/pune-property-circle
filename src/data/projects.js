@@ -49,6 +49,8 @@ import kohinoorImage from "../assets/projects/kohinoor.jpeg";
 import abhiruchiParisarResaleImage from "../assets/projects/abhiruchi-parisar-resale.jpeg";
 import miamiRentalImage from "../assets/projects/miami-rental.jpeg";
 import asawariRental311226Image from "../assets/projects/asawari-rental-31-12-26.jpeg";
+import oneParkPlace3BhkImage from "../assets/projects/one-park-place-3bhk.jpeg";
+import oneParkPlace4BhkImage from "../assets/projects/one-park-place-4bhk.jpeg";
 
 
 
@@ -1739,6 +1741,75 @@ tourUrl:
 
   tourUrl:
     "https://tours.punepropertycircle.com/tours/MiWWgaY_8"
+},
+// ========================================
+// NEW PROPERTY - ONE PARK PLACE 3 BHK
+// 01-01-2027
+// ========================================
+
+{
+  id: "new-one-park-place-3bhk",
+  name: "One Park Place 3 BHK",
+  sheetName: "one park place 3bhk 01-01-27",
+  category: "new",
+  location: "Warje, Pune",
+  type: "3 BHK",
+  status: "New Project",
+  image: oneParkPlace3BhkImage,
+
+  shortDescription:
+    "Explore One Park Place 3 BHK through an interactive 360° Virtual Tour.",
+
+  description:
+    "Experience One Park Place 3 BHK at Warje, Pune through an immersive 360° Virtual Tour from anywhere.",
+
+  features: [
+    "3 BHK Apartment",
+    "360° Virtual Tour Available",
+    "Interactive Property Experience",
+    "Mobile Friendly Virtual Tour"
+  ],
+
+  pricing: [],
+  has360: true,
+
+  tourUrl:
+    "https://tours.punepropertycircle.com/tours/MWbQTF-Y9"
+},
+
+// ========================================
+// NEW PROPERTY - ONE PARK PLACE 4 BHK
+// 01-01-2027
+// ========================================
+
+{
+  id: "new-one-park-place-4bhk",
+  name: "One Park Place 4 BHK",
+  sheetName: "one park place 4bhk 01-01-27",
+  category: "new",
+  location: "Warje, Pune",
+  type: "4 BHK",
+  status: "New Project",
+  image: oneParkPlace4BhkImage,
+
+  shortDescription:
+    "Explore One Park Place 4 BHK through an interactive 360° Virtual Tour.",
+
+  description:
+    "Experience One Park Place 4 BHK at Warje, Pune through an immersive 360° Virtual Tour from anywhere.",
+
+  features: [
+    "4 BHK Apartment",
+    "360° Virtual Tour Available",
+    "Interactive Property Experience",
+    "Mobile Friendly Virtual Tour"
+  ],
+
+  pricing: [],
+  has360: true,
+
+  tourUrl:
+    "https://tours.punepropertycircle.com/tours/rkKvvpgi1"
 },
 ];
 
