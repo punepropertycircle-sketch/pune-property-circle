@@ -908,6 +908,7 @@ tourUrl:
   tourUrl:
     "https://tours.punepropertycircle.com/tours/escJrZNKt"
 },
+
 {
   id: "invisible-project-1",
   name: "Kumar Magana City",
@@ -936,6 +937,38 @@ tourUrl:
 
   tourUrl:
     "https://tours.punepropertycircle.com/tours/nTH5JQB-JG"
+},
+// ========================================
+// INVISIBLE PROJECT - ONE PARK PLACE SHRI
+// 01-01-2027
+// ========================================
+
+{
+  id: "one-park-place-shri",
+  name: "One Park Place",
+  sheetName: "one park place shri 01-01-27",
+  category: "invisible",
+  location: "",
+  type: "Private 360 Virtual Tour",
+  status: "New Project",
+
+  shortDescription:
+    "Explore One Park Place through a 360° Virtual Tour.",
+
+  description:
+    "Experience One Park Place through an interactive 360° Virtual Tour.",
+
+  features: [
+    "360° Virtual Tour",
+    "Interactive Property Experience"
+  ],
+
+  pricing: [],
+
+  has360: true,
+
+  tourUrl:
+    "https://tours.punepropertycircle.com/tours/G5d1Ba_nV"
 },
 {
   id: "rental-project-7",
