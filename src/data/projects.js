@@ -51,6 +51,7 @@ import miamiRentalImage from "../assets/projects/miami-rental.jpeg";
 import asawariRental311226Image from "../assets/projects/asawari-rental-31-12-26.jpeg";
 import oneParkPlace3BhkImage from "../assets/projects/one-park-place-3bhk.jpeg";
 import oneParkPlace4BhkImage from "../assets/projects/one-park-place-4bhk.jpeg";
+import dhayariBungalowImage from "../assets/projects/dhayari-bungalow.jpeg";
 
 
 
@@ -1843,6 +1844,40 @@ tourUrl:
 
   tourUrl:
     "https://tours.punepropertycircle.com/tours/rkKvvpgi1"
+},
+// ========================================
+// RESALE PROPERTY - DHAYARI BUNGALOW
+// 02-01-2027
+// ========================================
+
+{
+  id: "resale-dhayari-bungalow",
+  name: "Dhayari Bungalow",
+  sheetName: "dhayari bungalow 02-01-27",
+  category: "resale",
+  location: "Dhayari, Pune",
+  type: "Bungalow",
+  status: "For Resale",
+  image: dhayariBungalowImage,
+
+  shortDescription:
+    "Explore Dhayari Bungalow through an interactive 360° Virtual Tour.",
+
+  description:
+    "Experience this resale bungalow in Dhayari, Pune through an immersive 360° Virtual Tour from anywhere.",
+
+  features: [
+    "Residential Bungalow",
+    "Resale Property",
+    "360° Virtual Tour Available",
+    "Mobile Friendly Virtual Tour"
+  ],
+
+  pricing: [],
+  has360: true,
+
+  tourUrl:
+    "https://tours.punepropertycircle.com/tours/iXlURhTWn"
 },
 ];
 
