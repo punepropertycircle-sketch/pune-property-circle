@@ -52,6 +52,7 @@ import asawariRental311226Image from "../assets/projects/asawari-rental-31-12-26
 import oneParkPlace3BhkImage from "../assets/projects/one-park-place-3bhk.jpeg";
 import oneParkPlace4BhkImage from "../assets/projects/one-park-place-4bhk.jpeg";
 import dhayariBungalowImage from "../assets/projects/dhayari-bungalow.jpeg";
+import bahaarFRentalImage from "../assets/projects/bahaar-f-rental.jpeg";
 
 
 
@@ -1878,6 +1879,40 @@ tourUrl:
 
   tourUrl:
     "https://tours.punepropertycircle.com/tours/iXlURhTWn"
+},
+// ========================================
+// RENTAL PROPERTY - BAHAAR F RENTAL
+// 02-01-2027
+// ========================================
+
+{
+  id: "rental-bahaar-f",
+  name: "Bahaar F Rental",
+  sheetName: "Bahaar F rental 02-01-27",
+  category: "rental",
+  location: "Nanded City, Pune",
+  type: "Rental Property",
+  status: "For Rent",
+  image: bahaarFRentalImage,
+
+  shortDescription:
+    "Explore Bahaar F Rental through an interactive 360° Virtual Tour.",
+
+  description:
+    "Experience Bahaar F Rental at Nanded City, Pune through an immersive 360° Virtual Tour from anywhere.",
+
+  features: [
+    "Rental Property",
+    "360° Virtual Tour Available",
+    "Interactive Property Experience",
+    "Mobile Friendly Virtual Tour"
+  ],
+
+  pricing: [],
+  has360: true,
+
+  tourUrl:
+    "https://tours.punepropertycircle.com/tours/NipL9KebV"
 },
 ];
 
